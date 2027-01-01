@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.zip
+*.html
+*.BIN
+*.PATCH
+*.YF4
+*.WAV
+.venv/
+.ruff_cache/
